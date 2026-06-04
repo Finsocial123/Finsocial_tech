@@ -1,0 +1,53 @@
+# robots.txt for https://finsocial.tech/
+# Generated: 2026-05-04
+
+# Allow all well-behaved crawlers
+User-agent: *
+Allow: /
+Allow: /products
+Allow: /investor
+Allow: /plugAi
+Allow: /services
+Allow: /contact
+Allow: /careers
+Allow: /careers/
+Allow: /voice-languages
+Allow: /try-hind-ai
+
+# Block common sensitive/private paths (add your own as needed)
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*.env$
+Disallow: /node_modules/
+
+# Block known bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Allow major AI crawlers (optional — remove if you want to block them)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap location
+Sitemap: https://finsocial.tech/sitemap.xml
+
+# LLMs file location (for AI discovery)
+# LLMs: https://finsocial.tech/llms.txt

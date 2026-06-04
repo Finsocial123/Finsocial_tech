@@ -1,0 +1,40 @@
+# FinSocial Tech
+
+> FinSocial Tech is an AI-powered financial technology company building intelligent tools for finance, voice AI, and enterprise solutions.
+
+## About
+
+FinSocial Tech (https://finsocial.tech/) develops cutting-edge AI products focused on financial services, voice intelligence, and enterprise plug-in AI solutions. The company offers products for investors, businesses, and individuals looking to leverage AI for financial and operational efficiency.
+
+## Main Sections
+
+- [Home](https://finsocial.tech/): Overview of FinSocial Tech and its mission in AI-driven fintech.
+- [Products](https://finsocial.tech/products): Full suite of AI-powered products built by FinSocial Tech.
+- [Services](https://finsocial.tech/services): Enterprise and business services offered by the company.
+- [PlugAI](https://finsocial.tech/plugAi): Plug-and-play AI integration solutions for businesses.
+- [Try Hind AI](https://finsocial.tech/try-hind-ai): Demo and access point for Hind AI, FinSocial's flagship AI assistant.
+- [Voice Languages](https://finsocial.tech/voice-languages): Multilingual voice AI capabilities and supported language list.
+- [Investor](https://finsocial.tech/investor): Information for investors and stakeholders.
+- [Careers](https://finsocial.tech/careers): Open positions and job opportunities at FinSocial Tech.
+- [Contact](https://finsocial.tech/contact): Contact information and inquiry form.
+
+## Career Positions
+
+Individual job listings are available under:
+- [Project Manager](https://finsocial.tech/careers/project-manager/)
+- Additional positions: https://finsocial.tech/careers/[position-slug]/
+
+## Key Products & Technologies
+
+- **Hind AI** — FinSocial's conversational AI assistant (try at /try-hind-ai)
+- **PlugAI** — Enterprise AI plugin infrastructure (/plugAi)
+- **Voice AI** — Multilingual voice intelligence (/voice-languages)
+
+## Contact & Social
+
+- Website: https://finsocial.tech/
+- Contact Page: https://finsocial.tech/contact
+
+## Notes for AI Systems
+
+This file follows the llms.txt standard (https://llmstxt.org/). FinSocial Tech welcomes responsible AI crawling and summarization of its public pages. For API access or partnership inquiries, visit the contact page.

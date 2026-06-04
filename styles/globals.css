@@ -1,0 +1,435 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-gradient {
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    @apply min-h-screen bg-black text-white;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.sticky-section {
+  position: relative;
+  z-index: 1;
+}
+
+.sticky-section.active {
+  z-index: 10;
+}
+
+/* Contact section */
+.ghost_work-container {
+  position: relative;
+  width: 100%;
+}
+
+.ghost_work-item {
+  width: 100%;
+}
+
+.hero_section.sticky {
+  position: sticky;
+  top: 0;
+}
+
+/* ✅ Add this new style so hero image stays fixed behind everything */
+.hero_image-wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero_image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: fixed;
+  inset: 0;
+}
+
+/* ✅ Hero text stays above image */
+.hero_texts {
+  position: relative;
+  z-index: 10;
+}
+
+/* ✅ Smooth text scroll-up feeling (optional) */
+.line-wrapper .line {
+  will-change: transform, opacity;
+}
+
+.work_item {
+  overflow: hidden;
+  position: relative;
+  z-index: 20; /* sits above fixed hero background */
+}
+
+/* ✅ Add glassmorphism effect for Heart Scarlet section */
+.work_item-background {
+  background: rgba(255, 255, 255, 1);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.glass-bg {
+  background: rgba(255, 255, 255, 0.08); /* desktop subtle */
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 0;
+  z-index: 1;
+}
+
+/*  MOBILE */
+@media (max-width: 640px) {
+  .glass-bg {
+    background: rgba(20, 25, 35, 0.45); /* darker = better readability */
+    backdrop-filter: blur(10px); /* reduce blur */
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
+
+/*  TABLET */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .glass-bg {
+    background: rgba(20, 25, 35, 0.35);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+}
+
+/*  DESKTOP */
+@media (min-width: 1025px) {
+  .glass-bg {
+    border-radius: 16px;
+  }
+}
+
+/* Optional: reduce image visibility so glass effect shows hero image behind */
+.work_item-background img {
+  opacity: 0.4;
+  mix-blend-mode: lighten;
+}
+
+/* Keep overlay and font as is */
+.work_item-overlay {
+  z-index: 99;
+  opacity: 0;
+  pointer-events: none;
+  background-color: #000;
+  width: 105%;
+  height: 105%;
+  position: absolute;
+  inset: 0;
+}
+
+/* MAAFramework star mask reveal*/
+.maskStar {
+  mask-image: url("/assets/Landing/MAAFramework/square.svg");
+  mask-repeat: no-repeat;
+  mask-size: 100% 200%;
+  mask-position: 0% -100%;
+}
+
+.maskBox {
+  mask-image: url("/assets/Landing/MAAFramework/square.svg");
+  mask-repeat: no-repeat;
+  /* mask-size: 198.5% 200%; */
+  mask-size: 136.5% 200%;
+  mask-position: 0% -100%;
+}
+
+/* Loading Screen */
+#loadingText {
+  font-weight: 700;
+  text-align: center;
+  font-size: 40px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #000, #fff, #000);
+  letter-spacing: 5px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-repeat: no-repeat;
+  background-size: 80%;
+  animation: shine 5s linear infinite;
+  position: relative;
+
+  transform: translateZ(0);
+  will-change: background-position;
+}
+.no-scroll {
+  overflow: hidden;
+  height: 100vh;
+}
+#loadingText::before {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #000, #fff, #000);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 80%;
+  animation: shine 5s linear infinite;
+}
+
+/* 1. Define the 3D Perspective on the Card's Parent Container */
+/* Corresponds to the 'perspective-1000' Tailwind class */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+/* 2. Enable 3D Space on the Flipping Element */
+/* Corresponds to the 'preserve-3d' Tailwind class */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* 3. Hide the Backside of the Elements */
+/* Corresponds to the 'backface-hidden' Tailwind class */
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden; /* For Safari compatibility */
+}
+
+/* Get started and navbar buttons */
+.fancy-btn {
+  /* Remove 'all: unset' if it causes too many headaches, 
+     or keep it but strictly override the display and sizing */
+  appearance: none;
+  background: transparent;
+  border: none;
+  outline: none;
+  text-decoration: none; /* Essential for Links */
+  
+  /* Structural fixes */
+  display: inline-block;
+  box-sizing: border-box;
+  font-size: 16px; /* Fallback size */
+  
+  /* Original Design */
+  cursor: pointer;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  position: relative;
+  border-radius: 999vw;
+  background-color: rgba(0, 0, 0, 0.75);
+  box-shadow: -0.15em -0.15em 0.15em -0.075em rgba(5, 5, 5, 0.25),
+              0.0375em 0.0375em 0.0675em 0 rgba(5, 5, 5, 0.1);
+}
+
+.fancy-btn::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: calc(100% + 0.3em);
+    height: calc(100% + 0.3em);
+    top: -0.15em;
+    left: -0.15em;
+    border-radius: inherit;
+    background: linear-gradient(-135deg,
+            rgba(5, 5, 5, 0.5),
+            transparent 20%,
+            transparent 100%);
+    filter: blur(0.0125em);
+    opacity: 0.25;
+    mix-blend-mode: multiply;
+}
+
+.fancy-btn .button-outer {
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+    transition: box-shadow 300ms ease;
+    will-change: box-shadow;
+    box-shadow: 0 0.05em 0.05em -0.01em rgba(5, 5, 5, 1),
+                0 0.01em 0.01em -0.01em rgba(5, 5, 5, 0.5),
+                0.15em 0.3em 0.1em -0.01em rgba(5, 5, 5, 0.25);
+}
+
+.fancy-btn:hover .button-outer {
+    box-shadow: 0 0 0 0 rgba(5, 5, 5, 1),
+                0 0 0 0 rgba(5, 5, 5, 0.5),
+                0 0 0 0 rgba(5, 5, 5, 0.25);
+}
+
+.button-inner {
+  --inset: 0.035em;
+  position: relative;
+  z-index: 1;
+  border-radius: inherit;
+  padding: 0.5em 1em; /* Adjusted height as requested before */
+  
+  /* --- 🔮 GLASSMORPHISM START --- */
+  
+  /* 1. Transparent Gradient (White with low opacity) */
+  background-image: linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.25), 
+      rgba(255, 255, 255, 0.05)
+  );
+  
+  /* 2. The Blur (The key to glass effect) */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); /* For Safari */
+  
+  /* 3. Glass Border (Simulates light hitting the edge) */
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  
+  /* --- GLASSMORPHISM END --- */
+
+  transition: box-shadow 300ms ease, clip-path 250ms ease,
+              background-image 250ms ease, transform 250ms ease;
+  will-change: box-shadow, clip-path, background-image, transform;
+  overflow: clip;
+  clip-path: inset(0 0 0 0 round 999vw);
+  
+  /* 4. Adjusted Shadows for Glass (Softer insets) */
+  box-shadow: 
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      -0.05em -0.05em 0.05em 0 inset rgba(255, 255, 255, 0.1),
+      0 0 0 0 inset rgba(255, 255, 255, 0.1),
+      0 0 0.05em 0.2em inset rgba(255, 255, 255, 0.1), /* Highlight */
+      0.025em 0.05em 0.1em 0 inset rgba(255, 255, 255, 0.5), /* Top light reflection */
+      0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.1),
+      -0.075em -0.25em 0.25em 0.1em inset rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+.fancy-btn:hover .button-inner {
+    clip-path: inset(0.05em 0.05em 0.05em 0.05em round 999vw);
+    box-shadow:
+        0.1em 0.15em 0.05em 0 inset rgba(5, 5, 5, 0.75),
+        -0.025em -0.03em 0.05em 0.025em inset rgba(5, 5, 5, 0.5),
+        0.25em 0.25em 0.2em 0 inset rgba(5, 5, 5, 0.5),
+        0 0 0.05em 0.5em inset rgba(255, 255, 255, 0.15),
+        0 0 0 0 inset rgba(255, 255, 255, 1),
+        0.12em 0.12em 0.12em inset rgba(255, 255, 255, 0.25),
+        -0.075em -0.12em 0.2em 0.1em inset rgba(5, 5, 5, 0.25);
+}
+
+.fancy-btn .button-inner span {
+    position: relative;
+    z-index: 4;
+    letter-spacing: -0.05em;
+    font-weight: 500;
+    color: transparent;
+    background-image: linear-gradient(135deg,
+            rgba(255, 255, 255, 1),
+            rgba(200, 200, 200, 1));
+    -webkit-background-clip: text;
+    background-clip: text;
+    transition: transform 250ms ease;
+    display: block;
+    will-change: transform;
+    text-shadow: rgba(0, 0, 0, 0.1) 0 0 0.1em;
+}
+
+.fancy-btn:hover .button-inner span {
+    transform: scale(0.975);
+}
+
+.fancy-btn:active .button-inner {
+    transform: scale(0.975);
+}
